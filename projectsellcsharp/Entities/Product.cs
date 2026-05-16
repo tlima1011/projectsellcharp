@@ -5,8 +5,8 @@ namespace projectsellcsharp.Entities
 {
     internal class Product
     {
-        public string Name { get; set; }
-        public double Price { get; set; }
+        protected string Name { get; set; }
+        protected double Price { get; set; }
 
         public Product()
         {

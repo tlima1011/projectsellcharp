@@ -5,7 +5,7 @@ namespace projectsellcharp
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello World!");
+            
         }
     }
 }
