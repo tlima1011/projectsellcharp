@@ -23,12 +23,8 @@ namespace projectsellcsharp.Entities
         {
             StringBuilder sb = new StringBuilder();
             //Iphone(used) $ 400.00(Manufacture date: 15 / 03 / 2017)
-            sb.Append(Name +"(used)" + " $ " + Price.ToString("F2",CultureInfo.InvariantCulture) + " Manufacture date: " + ManufactureDate);
-            
-            
-            return base.PriceTag();
+            sb.Append(Name +"(used)" + " $ " + Price.ToString("F2",CultureInfo.InvariantCulture) + " (Manufacture date: " + ManufactureDate.ToString("dd/MM/yyyy") + ")");
+            return sb.ToString();
         }
-
-
     }
 }
